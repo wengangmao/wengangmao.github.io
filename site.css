@@ -1,0 +1,39 @@
+/* Shared by every page. Loaded last, so these rules win over the styles inside each page. */
+
+/* Georgia draws digits at uneven heights ("2027", "MMS285"). Take only the digits from a font with even ones. */
+@font-face{font-family:"Even digits";src:local("Cambria"),local("Times New Roman"),local("Liberation Serif");unicode-range:U+30-39;size-adjust:104%}
+:root{--display:"Even digits",Georgia,"Times New Roman",serif}
+sub,sup{font-size:.78em;line-height:0}
+
+/* Phone menu. Without JavaScript the full menu stays visible. */
+.menu-button{display:none}
+@media(max-width:720px) and (scripting:enabled){
+ .nav{flex-wrap:wrap;gap:0;padding:8px 0}
+ .menu-button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid #ffffff5c;border-radius:6px;background:none;color:var(--white);font:600 .9375rem var(--body);cursor:pointer}
+ .menu-button svg{width:18px;height:18px}
+ .menu-button:hover,.menu-button[aria-expanded=true]{border-color:var(--accent);color:var(--accent)}
+ .menu-button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+ .nav nav{display:none;flex-basis:100%}
+ .menu-button[aria-expanded=true]+nav{display:block;margin-top:8px}
+ .nav nav ul{display:block}
+ .nav nav li{border-top:1px solid #ffffff24}
+ .nav nav li a{display:flex;min-height:48px;font-size:1rem}
+}
+
+/* Course pages */
+.course-header h1{max-width:36ch;text-wrap:balance}
+.part>p{margin-bottom:12px}
+.note-body .headerlink{opacity:0;text-decoration:none;transition:opacity .2s ease-out}
+.note-body :is(h1,h2,h3,h4):hover>.headerlink,.note-body .headerlink:focus-visible{opacity:1}
+.note-body section>.headerlink{display:none}
+
+/* Course list */
+.courses{display:grid;gap:clamp(14px,1.6vw,20px)}
+.courses .course,.courses .course:last-child{background:var(--white);border:1px solid var(--line);border-radius:8px;box-shadow:0 1px 2px #0a232e0f,0 6px 20px #0a232e0a;padding:clamp(16px,1.9vw,26px) clamp(16px,2.2vw,30px) 12px}
+
+.publication .kind{font-size:.8125rem}
+.record-links a{padding:9px 6px}
+
+/* Comfortable tap targets on touch screens */
+@media(pointer:coarse){.resources a{display:inline-flex;align-items:center;min-height:44px}.record-links a{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}}
+.authors strong{color:var(--ink);font-weight:650}

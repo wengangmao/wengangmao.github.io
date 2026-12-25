@@ -1,0 +1,60 @@
+:root{--ink:#122a34;--muted:#47606a;--navy:#0a232e;--paper:#f0f3f1;--white:#fff;--line:#cbd6d3;--accent:#a9e3ce;--teal:#165b53;--display:Georgia,"Times New Roman",serif;--body:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.6 var(--body)}a{color:inherit;text-underline-offset:.24em}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid currentColor;outline-offset:3px}a:hover{text-decoration-thickness:2px}h1,h2,h3,p{margin:0}.wrap{width:min(1280px,100% - clamp(40px,10vw,144px));margin-inline:auto}
+.skip{position:absolute;top:8px;left:8px;transform:translateY(-160%);z-index:3;padding:10px 16px;background:var(--white)}.skip:focus{transform:none}
+.top{background:var(--navy);color:var(--white)}.nav{display:flex;align-items:center;justify-content:space-between;gap:12px 32px;padding:17px 0;border-bottom:1px solid #ffffff36}.brand{min-height:44px;display:inline-flex;align-items:center;gap:12px;font-weight:650;text-decoration:none;letter-spacing:-.02em}.monogram{width:37px;height:34px;border:1px solid #9dbbb9;display:grid;place-items:center;font:700 .82rem var(--display);color:var(--accent);letter-spacing:.04em}
+.nav ul{display:flex;flex-wrap:wrap;gap:0 clamp(12px,3vw,34px);list-style:none;padding:0;margin:0}.nav li a{display:inline-flex;align-items:center;min-height:44px;font-size:.88rem;text-decoration:none;color:#dee8e7}.nav li a:hover,.nav li a[aria-current]{color:var(--accent);text-decoration:underline}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.foot{padding:12px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+@media(max-width:470px){.nav ul{column-gap:8px}.nav li a{font-size:.8rem}}@media(min-width:721px) and (max-width:960px){.nav{gap:12px 16px}.nav ul{column-gap:12px;flex-wrap:nowrap}.nav li a{font-size:.8rem;white-space:nowrap}.nav .brand{white-space:nowrap}}
+.foot-logo{width:clamp(104px,11vw,128px);height:auto;flex:none;mix-blend-mode:multiply}
+footer{font-size:.85rem}
+.foot a{font:inherit}
+.foot a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:720px){.nav{flex-wrap:wrap;gap:5px;padding:9px 0}.nav ul{column-gap:11px}.wrap{width:calc(100% - 40px)}}
+.course-header{padding:24px 0 34px}
+.course-header h1{max-width:28ch;margin:7px 0 11px;font:400 clamp(2rem,4vw,3rem)/1.08 var(--display);letter-spacing:-.043em}
+.course-header p{margin:0;color:#c3d6d7}
+.course-header a{color:var(--accent)}
+.course-header .course-code{color:var(--accent)}
+.course-code{color:var(--teal);font-size:.82rem;font-weight:750;letter-spacing:.07em}
+.course-layout{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:clamp(24px,4vw,58px);padding-block:30px 48px;align-items:start}
+.course-nav{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border-right:1px solid var(--line);padding-right:16px;scrollbar-width:thin}
+.course-nav a,.course-nav summary{display:block;padding:9px 5px;text-decoration:none;overflow-wrap:anywhere}
+.course-nav a:hover,.course-nav a[aria-current]{color:var(--teal);text-decoration:underline}
+.course-nav summary{display:list-item;cursor:pointer;font-weight:650;font-size:.88rem}
+.course-nav details+details{border-top:1px solid var(--line)}
+.course-nav details a{margin-left:11px;font-size:.85rem}
+.course-nav .part-overview{font-weight:650}
+.course-content{min-width:0}
+.course-content h2{font:400 clamp(1.55rem,2.4vw,2rem)/1.15 var(--display);letter-spacing:-.025em}
+.course-content h3{font-size:1.04rem;line-height:1.35}
+.course-content a{color:var(--teal)}
+.course-content p{color:var(--muted)}
+.course-tools{margin-bottom:20px}
+.course-tools label{font-size:.87rem;font-weight:650;display:block;margin-bottom:4px}
+.course-tools input{width:min(100%,32rem);background:var(--white);border:1px solid #778f8a;border-radius:4px;color:var(--ink);font:inherit;padding:9px 12px}
+.part{margin-block:24px 32px;scroll-margin-top:12px}
+.part h2{display:flex;align-items:baseline;gap:8px 13px;flex-wrap:wrap;margin-bottom:5px}
+.part .upcoming{font:650 .75rem/1.35 var(--body);color:var(--teal);background:#dce9e3;padding:3px 7px;border-radius:4px}
+.lecture{padding:13px 0 12px;border-top:1px solid var(--line);scroll-margin-top:12px}
+.lecture p{margin:4px 0 0;font-size:.91rem}
+.resources{display:flex;flex-wrap:wrap;gap:4px 12px;margin:6px 0 0;padding:0;list-style:none}
+.resources a{display:inline-block;font-size:.86rem;font-weight:650;padding:4px 0;overflow-wrap:anywhere}
+.note{margin:9px 0 0;padding:9px 13px;background:#e4eeea;border-left:3px solid var(--teal);font-size:.89rem;overflow-wrap:anywhere}
+.book-credit{font-size:.85rem;margin-top:24px;color:var(--muted)}
+.note-body{margin-top:24px;overflow-wrap:anywhere}
+.note-body section{margin-top:20px}
+.note-body h2,.note-body h3,.note-body h4{margin:18px 0 8px}
+.note-body p{margin-block:8px}
+.note-body ul,.note-body ol{padding-left:1.35em}
+.note-body img{display:block;max-width:100%;height:auto!important;object-fit:contain;margin-inline:auto}
+.note-body figure{margin:17px 0}
+.note-body figcaption{text-align:center;font-size:.9rem}
+.note-body pre,.note-body .math,.table-scroll{overflow:auto;max-width:100%}
+.note-body pre{padding:12px;background:#e5ebe8;border-radius:4px}
+.note-body table{width:100%;border-collapse:collapse;font-size:.86rem}
+.note-body th,.note-body td{padding:5px 8px;border:1px solid var(--line);text-align:left}
+.note-body .headerlink{margin-left:.45em;font-size:.7em}
+.note-body .admonition{padding:8px 12px;border-left:3px solid var(--teal);background:#e4eeea}
+[hidden]{display:none!important}
+@media(max-width:767px){.course-layout{grid-template-columns:minmax(0,1fr);gap:20px;padding-top:20px}.course-nav{position:static;max-height:none;overflow:visible;border-right:0;border-bottom:1px solid var(--line);padding:0 0 10px}.course-nav details a{padding-block:10px}}
