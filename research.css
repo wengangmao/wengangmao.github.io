@@ -233,6 +233,7 @@ html{scroll-padding-top:16px}
 .area-head .area-summary{max-width:95ch;color:#e4f1ec}
 .topics-label{color:var(--teal);font-size:.8125rem;font-weight:700;letter-spacing:.065em;text-transform:uppercase}
 .project{margin:10px 0 0;padding:14px clamp(14px,1.5vw,20px) 6px;border:0;border-left:3px solid #8fb8ab;border-radius:0 6px 6px 0;background:var(--paper)}
-.platforms-overview{width:min(100% - 40px,1600px);max-width:none;margin:0 auto;padding-bottom:clamp(20px,2.6vw,34px)}
+.platforms-overview{width:min(1040px,100% - clamp(40px,10vw,144px));margin:0 auto;padding-bottom:clamp(20px,2.6vw,34px)}
+@media(min-width:601px){.page-header:has(+.platforms-overview){padding-bottom:20px}}
 .platforms-overview .zoom{border:0;border-radius:0;background:none}.platforms-overview img{display:block;width:100%;height:auto}
 .platforms-overview figcaption{padding-top:12px;text-align:center;text-wrap:balance;color:#c3d6d7;font-size:.875rem;line-height:1.45}
