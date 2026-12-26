@@ -5,6 +5,8 @@
 :root{--display:"Even digits",Georgia,"Times New Roman",serif}
 sub,sup{font-size:.78em;line-height:0}
 
+.logo{flex:none;width:44px;height:44px}
+
 /* Phone menu. Without JavaScript the full menu stays visible. */
 .menu-button{display:none}
 @media(max-width:720px) and (scripting:enabled){
@@ -14,11 +16,14 @@ sub,sup{font-size:.78em;line-height:0}
  .menu-button:hover,.menu-button[aria-expanded=true]{border-color:var(--accent);color:var(--accent)}
  .menu-button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
  .nav nav{display:none;flex-basis:100%}
- .menu-button[aria-expanded=true]+nav{display:block;margin-top:8px}
+ .menu-button[aria-expanded=true]+nav{display:block;margin-top:8px;max-height:calc(100vh - 70px);max-height:calc(100dvh - 70px);overflow-y:auto}
  .nav nav ul{display:block}
  .nav nav li{border-top:1px solid #ffffff24}
- .nav nav li a{display:flex;min-height:48px;font-size:1rem}
+ .nav nav li a{display:flex;min-height:56px;font-size:1.25rem}
 }
+
+/* Larger links in the text on phones */
+@media(max-width:720px){.text-link{font-size:1.0625rem}}
 
 /* Course pages */
 .course-header h1{max-width:36ch;text-wrap:balance}
